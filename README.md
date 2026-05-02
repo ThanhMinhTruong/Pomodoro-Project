@@ -19,5 +19,5 @@ A lightweight, terminal-based productivity tool that implements the Pomodoro tec
 2. Download the script.
 3. Run the following command in your terminal:
    ```bash
-   python your_filename.py
+   python Pomodoro.py
    ```
